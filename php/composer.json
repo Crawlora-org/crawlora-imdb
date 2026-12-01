@@ -1,6 +1,6 @@
 {
   "name": "crawlora/imdb",
-  "description": "Crawlora IMDb API client with 30 endpoints for title and name search, charts, ratings, credits, awards, episodes, reviews, images, and title metadata",
+  "description": "PHP client for Crawlora's hosted IMDb API. Access title and name search, charts, ratings, credits, awards, episodes, reviews, images, and title metadata.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -44,6 +44,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=imdb-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-imdb",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=imdb-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-imdb/blob/main/php/README.md"
   }
 }

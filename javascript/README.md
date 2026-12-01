@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted IMDb API.
 It exposes 30 API endpoints for title and name search, charts, ratings, credits, awards, episodes, reviews, images, and title metadata through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=imdb-javascript-homepage). It does not run a browser or scrape IMDb locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by IMDb or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=imdb-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=imdb-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=imdb-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=imdb-javascript-pricing)
+
 ## Install
 
 ```sh

@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-imdb"
   spec.version = Crawlora::Imdb::VERSION
   spec.summary = "IMDb API client for Crawlora (30 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted IMDb API. Covers title and name search, charts, ratings, credits, awards, episodes, reviews, images, and title metadata across 30 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted IMDb API. Access title and name search, charts, ratings, credits, awards, episodes, reviews, images, and title metadata. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
